@@ -1,7 +1,7 @@
 1. Clone git repository...
 
-        git clone https://github.com/teclamat/snake_game.git
-        cd snake_game
+        git clone https://github.com/teclamat/frogger_game.git
+        cd frogger_game
         git config --local user.name "Name Surname"
         git config --local user.email "commiting_user@domain.com"
 
@@ -13,7 +13,7 @@
 
 2. Create branch for your task
 
-        git checkout -b snake/###/1
+        git checkout -b frogger/###/1
 
 3. Track remote master branch
 
