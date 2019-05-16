@@ -1,6 +1,6 @@
 1. Stage your changes and commit
 
-        git commit -am "[SNAKE-###] Some commit message"
+        git commit -am "[FROGGER-###] Some commit message"
 
 1. Check if there wasn't any changes in `master`
 
